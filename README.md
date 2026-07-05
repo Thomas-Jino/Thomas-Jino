@@ -1,16 +1,22 @@
-## Hi there 👋
+### Thomas Jino
+**Founder & CTO @ Avaniel Global Solutions** | **Computer Science & Engineering Student**
 
-<!--
-**Thomas-Jino/Thomas-Jino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a developer and technical founder focused on building practical, scalable solutions. I prefer logic-driven problem-solving and focus on turning complex technical requirements into streamlined applications. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Stack
+*   **Languages & Frameworks:** Python (FastAPI, Flask, Flet), JavaScript, React
+*   **Data & Architecture:** PostgreSQL, MySQL, DBMS, Object-Oriented Programming
+*   **Certifications:** 10+ professional certificates, including *Google IT Automation* and *PostgreSQL for Everybody* (UMich).
+
+---
+
+### 🚀 Featured Work
+*(Update these with the actual links to your repositories)*
+
+*   **[Human Resource Management System](link-to-repo):** A complete HRMS software project built from the ground up using Python and MySQL.
+*   **[Travel Page Architecture](link-to-repo):** Front-end interface integrated with a Flask/FastAPI back-end and PostgreSQL database.
+*   **[Educational Institution Webpage](link-to-repo):** A model user-friendly front-end designed for educational institutions.
+
+📫 **Let's Connect:** [Portfolio](https://thomasjino-page.onrender.com/) | [Email](mailto:contact.thomasjino@gmail.com) | [LinkedIn](link-to-your-linkedin)
