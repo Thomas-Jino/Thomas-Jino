@@ -19,4 +19,4 @@ I am a developer and technical founder focused on building practical, scalable s
 *   **[Travel Page Architecture](link-to-repo):** Front-end interface integrated with a Flask/FastAPI back-end and PostgreSQL database.
 *   **[Educational Institution Webpage](link-to-repo):** A model user-friendly front-end designed for educational institutions.
 
-📫 **Let's Connect:** [Portfolio](https://thomasjino-page.onrender.com/) | [Email](mailto:contact.thomasjino@gmail.com) | [LinkedIn](link-to-your-linkedin)
+📫 **Let's Connect:** [Portfolio](https://thomasjino-page.onrender.com/) | [Email](mailto:contact.thomasjino@gmail.com) | [LinkedIn](https://www.linkedin.com/in/thomas-jino/)
